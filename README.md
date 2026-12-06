@@ -4,7 +4,7 @@ Personal Codex skills for literature discovery, paper analysis, Zotero-to-Obsidi
 
 ## Architecture
 
-- `skills/`: personal skills maintained in this repository.
+- `skills/`: personal skills maintained in this repository (including `research-innovation` for cross-disciplinary topic selection and novelty auditing).
 - `vendor/nature-skills/`: upstream Nature Skills Git submodule; do not edit it locally.
 - `vendor/obsidian-skills/`: upstream Obsidian format skills Git submodule; do not edit it locally.
 - `local-vendor/`: untracked local snapshots of source-specific third-party skills such as CNKI.
@@ -17,6 +17,23 @@ Personal Codex skills for literature discovery, paper analysis, Zotero-to-Obsidi
 
 Read [docs/workflows.md](docs/workflows.md) for the workflow and trigger map.
 Read [docs/windows-migration.md](docs/windows-migration.md) before moving the workflow to Windows.
+
+## `research-innovation` (Standalone Skill)
+
+[`skills/research-innovation/SKILL.md`](skills/research-innovation/SKILL.md) provides a cross-disciplinary, six-step workflow for research topic evaluation and novelty auditing across Obsidian notes, Zotero libraries, public literature search, and optional project code/data:
+
+1. Build a merged evidence matrix (distinguishing personal hypotheses, clippings, and paper claims, with reading depth and evidence grades).
+2. Identify real cross-paper disagreements and filter out pseudo-gaps.
+3. State phenomena factually and propose competing explanations with distinguishable predictions.
+4. Require three checks for cross-domain method transfer and design a minimal validation plan.
+5. Run four-element decomposition and four-group bilingual novelty checks to surface the strongest counter-evidence.
+6. Converge to at most three candidates (allowing zero) with six-dimension scoring and explicit stop conditions.
+
+### Quick install for `research-innovation`
+
+- **Single-skill install (Codex / Gemini CLI)**: copy `skills/research-innovation/SKILL.md` to `~/.agents/skills/research-innovation/SKILL.md` (or `~/.gemini/skills/research-innovation/SKILL.md` for Gemini CLI), start a new conversation, and invoke `$research-innovation` (or verify via `/skills list`).
+- **Gemini Web**: open `gemini.google.com` → `Customize` → `Skills` → `Create`, upload [`skills/research-innovation/SKILL.md`](skills/research-innovation/SKILL.md) (or paste its instructions manually).
+- **Full repository setup**: follow [Initial setup](#initial-setup) below.
 
 ## Initial setup
 
